@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Jupiter" tests="3" skipped="0" failures="0" errors="0" time="0.081" hostname="LAPTOP-KRC66UMF" timestamp="2026-12-02T01:10:51">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="\"/>
+<property name="java.class.path" value="lib\junit-platform-console-standalone-1.10.2.jar"/>
+<property name="java.class.version" value="69.0"/>
+<property name="java.home" value="C:\Users\Paul\.vscode\extensions\redhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64"/>
+<property name="java.io.tmpdir" value="C:\Users\Paul\AppData\Local\Temp\"/>
+<property name="java.library.path" value="C:\Users\Paul\.vscode\extensions\redhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Google\Chrome\Application;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\dotnet\;C:\Users\Paul\AppData\Local\Microsoft\WindowsApps;C:\Users\Paul\AppData\Local\PowerToys\DSCModules\;C:\Users\Paul\AppData\Local\PowerToys\bin\;c:\Users\Paul\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;C:\Users\Paul\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;c:\Users\Paul\.vscode\extensions\vscjava.vscode-java-debug-0.60.0\bundled\scripts\noConfigScripts;."/>
+<property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+<property name="java.runtime.version" value="25.0.4.1+1-LTS"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="25"/>
+<property name="java.vendor" value="Eclipse Adoptium"/>
+<property name="java.vendor.url" value="https://adoptium.net/"/>
+<property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+<property name="java.vendor.version" value="Temurin-25.0.4.1+1"/>
+<property name="java.version" value="25.0.4.1"/>
+<property name="java.version.date" value="2026-08-18"/>
+<property name="java.vm.compressedOopsMode" value="Zero based"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="25"/>
+<property name="java.vm.vendor" value="Eclipse Adoptium"/>
+<property name="java.vm.version" value="25.0.4.1+1-LTS"/>
+<property name="jdk.debug" value="release"/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="MS950"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Windows 11"/>
+<property name="os.version" value="10.0"/>
+<property name="path.separator" value=";"/>
+<property name="stderr.encoding" value="ms950"/>
+<property name="stdin.encoding" value="ms950"/>
+<property name="stdout.encoding" value="ms950"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="C:\Users\Paul\.vscode\extensions\redhat.java-1.58.0-win32-x64\jre\25.0.4.1-win32-x86_64\bin"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.cpu.isalist" value="amd64"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="lib\junit-platform-console-standalone-1.10.2.jar execute --class-path out --select-class tw.edu.testing.BoundaryValueTest --reports-dir reports\junit"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="MS950"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="sun.os.patch.level" value=""/>
+<property name="user.country" value="TW"/>
+<property name="user.dir" value="C:\code\115java"/>
+<property name="user.home" value="C:\Users\Paul"/>
+<property name="user.language" value="zh"/>
+<property name="user.name" value="Paul"/>
+<property name="user.script" value=""/>
+<property name="user.timezone" value="Asia/Taipei"/>
+<property name="user.variant" value=""/>
+</properties>
+<testcase name="testCompletedCoursesCountBoundaryValues()" classname="tw.edu.testing.BoundaryValueTest" time="0.001">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:tw.edu.testing.BoundaryValueTest]/[method:testCompletedCoursesCountBoundaryValues()]
+display-name: testCompletedCoursesCountBoundaryValues()
+]]></system-out>
+</testcase>
+<testcase name="testStudentCountBoundaryValues()" classname="tw.edu.testing.BoundaryValueTest" time="0.003">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:tw.edu.testing.BoundaryValueTest]/[method:testStudentCountBoundaryValues()]
+display-name: testStudentCountBoundaryValues()
+]]></system-out>
+</testcase>
+<testcase name="testFloatingPointBoundaryValues()" classname="tw.edu.testing.BoundaryValueTest" time="0.026">
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]/[class:tw.edu.testing.BoundaryValueTest]/[method:testFloatingPointBoundaryValues()]
+display-name: testFloatingPointBoundaryValues()
+]]></system-out>
+</testcase>
+<system-out><![CDATA[
+unique-id: [engine:junit-jupiter]
+display-name: JUnit Jupiter
+]]></system-out>
+</testsuite>
